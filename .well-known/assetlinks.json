@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.vercel.the_onball_game.twa",
+        "sha256_cert_fingerprints": ["FD:60:8E:A9:F3:2C:2F:C6:56:C3:31:9F:C7:3B:EF:84:9E:16:73:5B:F3:2C:9D:6E:00:4C:D6:FB:04:9F:B8:28"]
+      }
+    }]
